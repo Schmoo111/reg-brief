@@ -1,0 +1,15 @@
+{
+  "name": "Reg Brief",
+  "short_name": "Reg Brief",
+  "description": "Daily brief on banking regulators, tech and cyber risk, fines and breaches, with audio.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f8f7",
+  "theme_color": "#0b6764",
+  "icons": [
+    {"src": "/icons/icon-192-v3.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icons/icon-512-v3.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/icons/maskable-512-v3.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
